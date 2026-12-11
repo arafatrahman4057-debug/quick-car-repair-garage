@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Quick Car Repair Garage in Umm Ramool, Dubai. Book car AC, mechanical, electrical and computer diagnostic services.">
+  <meta name="theme-color" content="#111827">
+  <title>Quick Car Repair Garage | Dubai</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="Quick Car Repair Garage home">
+    <span class="brand-mark">Q</span><span>QUICK <b>CAR REPAIR</b><small>GARAGE · DUBAI</small></span>
+  </a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+  <nav id="nav">
+    <a href="#services" data-i18n="navServices">Services</a>
+    <a href="#offers" data-i18n="navOffers">Offers</a>
+    <a href="#booking" data-i18n="navBooking">Book Now</a>
+    <a href="#location" data-i18n="navLocation">Location</a>
+    <select id="language" aria-label="Choose language">
+      <option value="en">English</option><option value="bn">বাংলা</option><option value="hi">हिन्दी</option>
+    </select>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="eyebrow" data-i18n="eyebrow">YOUR TRUSTED GARAGE IN DUBAI</p>
+      <h1 data-i18n="heroTitle">Your Car,<br><span>Our Responsibility.</span></h1>
+      <p class="hero-copy" data-i18n="heroCopy">Professional car repair and maintenance at affordable prices in Dubai.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#booking" data-i18n="bookAppointment">Book an Appointment</a>
+        <a class="btn btn-outline" href="tel:+971567882548" data-i18n="callNow">Call Now</a>
+      </div>
+      <p class="hero-note">📍 Umm Ramool, Dubai · Near Abu Hail Restaurant</p>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="art-glow"></div><div class="car-shape"><div class="car-window"></div><div class="wheel wheel-one"></div><div class="wheel wheel-two"></div></div>
+      <div class="art-tag">DRIVE WITH CONFIDENCE</div>
+    </div>
+  </section>
+
+  <section class="trust-strip">
+    <div><strong>AC</strong><span>Repair & Gas Filling</span></div>
+    <div><strong>⚡</strong><span>Electrical Work</span></div>
+    <div><strong>⚙</strong><span>Mechanical Work</span></div>
+    <div><strong>OBD</strong><span>Computer Diagnosis</span></div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="section-heading"><p class="eyebrow">WHAT WE DO</p><h2 data-i18n="servicesTitle">Our Garage Services</h2><p data-i18n="servicesCopy">Practical repair and maintenance support for your vehicle.</p></div>
+    <div class="service-grid">
+      <article class="service-card"><div class="service-icon">❄</div><h3 data-i18n="acTitle">Car AC Services</h3><p data-i18n="acCopy">AC inspection, repair and gas filling.</p></article>
+      <article class="service-card"><div class="service-icon">⚙</div><h3 data-i18n="mechTitle">Mechanical Work</h3><p data-i18n="mechCopy">Mechanical repairs and general maintenance.</p></article>
+      <article class="service-card"><div class="service-icon">⚡</div><h3 data-i18n="elecTitle">Electrical Work</h3><p data-i18n="elecCopy">Electrical fault checking and repair.</p></article>
+      <article class="service-card"><div class="service-icon">▣</div><h3 data-i18n="diagTitle">Computer Diagnosis</h3><p data-i18n="diagCopy">Vehicle computer scanning and diagnostics.</p></article>
+      <article class="service-card"><div class="service-icon">🔧</div><h3 data-i18n="maintTitle">General Maintenance</h3><p data-i18n="maintCopy">Routine checks and maintenance support.</p></article>
+      <article class="service-card"><div class="service-icon">✓</div><h3 data-i18n="inspectTitle">Car Inspection</h3><p data-i18n="inspectCopy">General vehicle inspection and problem assessment.</p></article>
+    </div>
+  </section>
+
+  <section class="offer-section" id="offers">
+    <div class="offer-inner">
+      <div><p class="eyebrow">LIMITED-TIME PROMOTION</p><h2 data-i18n="offerTitle">Special Offers</h2><p data-i18n="offerDates">13–16 December</p><p class="offer-disclaimer" data-i18n="offerDisclaimer">Offer dates are shown as supplied. Contact the garage to confirm current availability.</p></div>
+      <div class="offer-cards">
+        <div class="offer-card"><span>COMPUTER CHECKING</span><strong>AED 30</strong><small>Per check</small></div>
+        <div class="offer-card"><span>AC GAS FILLING</span><strong>AED 70</strong><small>Family cars only</small></div>
+      </div>
+    </div>
+    <p class="discount-note" data-i18n="discountNote">Special discounts are also available on other repair work. Ask us for details.</p>
+  </section>
+
+  <section class="section booking-section" id="booking">
+    <div class="section-heading"><p class="eyebrow">QUICK & EASY</p><h2 data-i18n="bookingTitle">Book Your Appointment</h2><p data-i18n="bookingCopy">Share your vehicle details and preferred time. WhatsApp will open with your booking message ready to send.</p></div>
+    <form id="bookingForm" class="booking-form">
+      <div class="form-grid">
+        <label><span data-i18n="fullName">Full Name *</span><input name="name" required maxlength="100" autocomplete="name" placeholder="Your name"></label>
+        <label><span data-i18n="mobile">Mobile Number *</span><input name="phone" required type="tel" maxlength="25" placeholder="+971 5X XXX XXXX"></label>
+        <label><span data-i18n="carBrand">Car Brand *</span><input name="brand" required maxlength="60" placeholder="Toyota, Nissan, etc."></label>
+        <label><span data-i18n="carModel">Car Model *</span><input name="model" required maxlength="60" placeholder="Camry, Sunny, etc."></label>
+        <label><span data-i18n="plate">Car Plate Number *</span><input name="plate" required maxlength="30" placeholder="Plate number"></label>
+        <label><span data-i18n="year">Manufacturing Year</span><input name="year" type="number" min="1980" max="2035" placeholder="e.g. 2020"></label>
+        <label><span data-i18n="vehicleType">Vehicle Type *</span><select name="vehicle" required><option value="">Select type</option><option>Family Car</option><option>Commercial Car</option><option>Other</option></select></label>
+        <label><span data-i18n="service">Required Service *</span><select name="service" required><option value="">Select service</option><option>AC Repair</option><option>AC Gas Filling</option><option>Mechanical Work</option><option>Electrical Work</option><option>Computer Checking</option><option>General Maintenance</option><option>Full Car Inspection</option><option>Other</option></select></label>
+        <label><span data-i18n="date">Preferred Date *</span><input name="date" id="bookingDate" type="date" required></label>
+        <label><span data-i18n="time">Preferred Time *</span><input name="time" type="time" required></label>
+        <label class="full"><span data-i18n="problem">Describe the car problem *</span><textarea name="problem" required rows="4" maxlength="1000" placeholder="Please describe what is happening with your car..."></textarea></label>
+      </div>
+      <label class="consent"><input type="checkbox" required><span data-i18n="consent">I confirm that the information provided is correct.</span></label>
+      <button class="btn btn-primary submit-btn" type="submit" data-i18n="submitBooking">Submit Booking via WhatsApp</button>
+      <p class="form-help" data-i18n="formHelp">Your WhatsApp app will open with the details. Please press Send to deliver your request to the garage.</p>
+      <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+    </form>
+  </section>
+
+  <section class="why-section">
+    <div class="section-heading"><p class="eyebrow">WHY CHOOSE US</p><h2 data-i18n="whyTitle">Service You Can Count On</h2></div>
+    <div class="why-grid"><div>✓ <b data-i18n="why1">Affordable service options</b></div><div>✓ <b data-i18n="why2">Multiple repair services in one garage</b></div><div>✓ <b data-i18n="why3">Easy appointment requests</b></div><div>✓ <b data-i18n="why4">Convenient Dubai location</b></div></div>
+  </section>
+
+  <section class="location-section" id="location">
+    <div><p class="eyebrow">COME VISIT US</p><h2 data-i18n="locationTitle">Find Our Garage</h2><p>Umm Ramool, Dubai, UAE<br>Near Abu Hail Restaurant</p><a class="btn btn-primary" href="https://maps.app.goo.gl/gTR13AL7KYtRAuju9" target="_blank" rel="noopener">📍 <span data-i18n="directions">Get Directions</span></a></div>
+    <div class="map-panel"><div class="map-pin">📍</div><strong>QUICK CAR REPAIR GARAGE</strong><span>Umm Ramool · Dubai</span><a href="https://maps.app.goo.gl/gTR13AL7KYtRAuju9" target="_blank" rel="noopener">Open in Google Maps ↗</a></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <a class="brand footer-brand" href="#home"><span class="brand-mark">Q</span><span>QUICK <b>CAR REPAIR</b><small>GARAGE · DUBAI</small></span></a>
+  <p data-i18n="footerLine">Best Service, Affordable Price.</p>
+  <div class="footer-links"><a href="tel:+971567882548">Call: +971 56 788 2548</a><a href="https://wa.me/971544870734" target="_blank" rel="noopener">WhatsApp: +971 54 487 0734</a><a href="https://maps.app.goo.gl/gTR13AL7KYtRAuju9" target="_blank" rel="noopener">Google Maps</a></div>
+  <small>© <span id="yearNow"></span> Quick Car Repair Garage. All rights reserved.</small>
+</footer>
+
+<a class="floating-whatsapp" href="https://wa.me/971544870734" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">☏</a>
+<script src="script.js"></script>
+</body>
+</html>
